@@ -583,6 +583,7 @@ const ApplicationSettings = () => {
               <MenuItem value="sk">Slovenčina (SK)</MenuItem>
               <MenuItem value="sv">Svenska (SV)</MenuItem>
               <MenuItem value="tr">Türk (TR)</MenuItem>
+              <MenuItem value="zh">简体中文 (ZH)</MenuItem>
             </TextField>
           </Grid>
           <Grid size={3}>
