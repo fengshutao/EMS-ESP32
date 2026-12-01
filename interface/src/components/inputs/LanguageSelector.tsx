@@ -16,6 +16,7 @@ import PLflag from 'i18n/PL.svg';
 import SKflag from 'i18n/SK.svg';
 import SVflag from 'i18n/SV.svg';
 import TRflag from 'i18n/TR.svg';
+import ZHflag from 'i18n/ZH.svg';
 import { I18nContext } from 'i18n/i18n-react';
 import type { Locales } from 'i18n/i18n-types';
 import { loadLocaleAsync } from 'i18n/i18n-util.async';
@@ -40,7 +41,8 @@ const LANGUAGE_OPTIONS: LanguageOption[] = [
   { key: 'pl', flag: PLflag, label: 'PL' },
   { key: 'sk', flag: SKflag, label: 'SK' },
   { key: 'sv', flag: SVflag, label: 'SV' },
-  { key: 'tr', flag: TRflag, label: 'TR' }
+  { key: 'tr', flag: TRflag, label: 'TR' },
+  { key: 'zh', flag: ZHflag, label: 'ZH' }
 ];
 
 const LanguageSelector = () => {
