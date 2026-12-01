@@ -312,7 +312,8 @@ export const BOARD_PROFILES = {
   OLIMEXPOEW: 'Olimex ESP32-POE-ISO WROVER (PSRAM)',
   C3MINI: 'Wemos C3 Mini',
   S2MINI: 'Wemos S2 Mini',
-  S3MINI: 'Liligo S3'
+  S3MINI: 'Liligo S3',
+  C3XIAO: 'XIAO Gateway C3'
 } as const;
 
 export type BoardProfileKey = keyof typeof BOARD_PROFILES;
